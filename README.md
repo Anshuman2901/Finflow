@@ -309,5 +309,6 @@ npx gh-pages -d dist
 - **Stack**: React 18 · Redux Toolkit · Tailwind CSS · Recharts · Vite
 - **Architecture**: Hybrid (JSON Server + External API + localStorage fallback)
 - **Version**: 1.0.0
-#   F i n f l o w  
+#   F i n f l o w 
+ 
  
