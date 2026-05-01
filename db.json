@@ -1,0 +1,141 @@
+{
+  "transactions": [
+    {
+      "id": "tx001",
+      "title": "Monthly Salary",
+      "amount": 55000,
+      "type": "income",
+      "category": "Salary",
+      "date": "2024-11-01",
+      "note": "Company payroll",
+      "createdAt": "2024-11-01T09:00:00.000Z"
+    },
+    {
+      "id": "tx002",
+      "title": "Freelance Project",
+      "amount": 18000,
+      "type": "income",
+      "category": "Freelance",
+      "date": "2024-11-04",
+      "note": "React dashboard build",
+      "createdAt": "2024-11-04T10:00:00.000Z"
+    },
+    {
+      "id": "tx003",
+      "title": "Grocery Shopping",
+      "amount": 3800,
+      "type": "expense",
+      "category": "Food",
+      "date": "2024-11-05",
+      "note": "Big Bazaar",
+      "createdAt": "2024-11-05T11:00:00.000Z"
+    },
+    {
+      "id": "tx004",
+      "title": "Electricity Bill",
+      "amount": 2400,
+      "type": "expense",
+      "category": "Bills",
+      "date": "2024-11-06",
+      "note": "Monthly utility",
+      "createdAt": "2024-11-06T08:00:00.000Z"
+    },
+    {
+      "id": "tx005",
+      "title": "Uber Rides",
+      "amount": 1800,
+      "type": "expense",
+      "category": "Travel",
+      "date": "2024-11-07",
+      "note": "Weekly commute",
+      "createdAt": "2024-11-07T09:30:00.000Z"
+    },
+    {
+      "id": "tx006",
+      "title": "Doctor Visit",
+      "amount": 800,
+      "type": "expense",
+      "category": "Health",
+      "date": "2024-11-08",
+      "note": "General checkup",
+      "createdAt": "2024-11-08T14:00:00.000Z"
+    },
+    {
+      "id": "tx007",
+      "title": "Netflix Subscription",
+      "amount": 649,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2024-11-09",
+      "note": "OTT platform",
+      "createdAt": "2024-11-09T10:00:00.000Z"
+    },
+    {
+      "id": "tx008",
+      "title": "Udemy Course",
+      "amount": 2999,
+      "type": "expense",
+      "category": "Education",
+      "date": "2024-11-10",
+      "note": "React + Node.js",
+      "createdAt": "2024-11-10T11:00:00.000Z"
+    },
+    {
+      "id": "tx009",
+      "title": "Restaurant Dinner",
+      "amount": 2100,
+      "type": "expense",
+      "category": "Food",
+      "date": "2024-11-12",
+      "note": "Family outing",
+      "createdAt": "2024-11-12T20:00:00.000Z"
+    },
+    {
+      "id": "tx010",
+      "title": "Investment Returns",
+      "amount": 4500,
+      "type": "income",
+      "category": "Investment",
+      "date": "2024-11-15",
+      "note": "Mutual funds dividend",
+      "createdAt": "2024-11-15T09:00:00.000Z"
+    },
+    {
+      "id": "tx011",
+      "title": "Flight Tickets",
+      "amount": 9500,
+      "type": "expense",
+      "category": "Travel",
+      "date": "2024-11-15",
+      "note": "Mumbai trip",
+      "createdAt": "2024-11-15T12:00:00.000Z"
+    },
+    {
+      "id": "tx012",
+      "title": "Performance Bonus",
+      "amount": 10000,
+      "type": "income",
+      "category": "Salary",
+      "date": "2024-11-20",
+      "note": "Q3 performance bonus",
+      "createdAt": "2024-11-20T10:00:00.000Z"
+    }
+  ],
+  "budgets": [
+    { "id": "b001", "category": "Food",      "limit": 8000  },
+    { "id": "b002", "category": "Travel",    "limit": 6000  },
+    { "id": "b003", "category": "Bills",     "limit": 4000  },
+    { "id": "b004", "category": "Shopping",  "limit": 3000  },
+    { "id": "b005", "category": "Health",    "limit": 2500  },
+    { "id": "b006", "category": "Education", "limit": 5000  }
+  ],
+  "goals": [
+    { "id": "g001", "name": "Emergency Fund", "target": 100000, "current": 35000, "icon": "🛡️", "createdAt": "2024-10-01T00:00:00.000Z" },
+    { "id": "g002", "name": "New Laptop",     "target": 80000,  "current": 22000, "icon": "💻", "createdAt": "2024-10-01T00:00:00.000Z" },
+    { "id": "g003", "name": "Europe Trip",    "target": 200000, "current": 55000, "icon": "✈️",  "createdAt": "2024-10-01T00:00:00.000Z" }
+  ],
+  "userPreferences": {
+    "currency": "INR",
+    "theme": "dark"
+  }
+}
